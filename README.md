@@ -1,1 +1,1 @@
-ZH Digital
+ZH-DIGITAL
